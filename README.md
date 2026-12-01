@@ -112,6 +112,3 @@
 `VMware` `VirtualBox` `Cisco Packet Tracer`
 
 ---
-
-## 📫 Contact
-- ✉️ Email: h4em22@gmail.com
